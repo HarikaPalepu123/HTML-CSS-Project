@@ -1,0 +1,45 @@
+body{
+    background-color: aqua;
+    height:100vx;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+   width: 300px;
+   background-color: white;
+   padding: 20px;
+   text-align: center;
+   border-radius: 15px;
+   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+   /* transition: transform 0.3s ease,box-shadow 0.3s ease; */
+}
+.card img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+.card h1{
+    color:#333;
+}
+.card p{
+    color: #666;
+    font-size: 14px;
+}
+ .card:hover{
+    transform: translateY(-10px);
+     
+ }
+button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #45a049;
+    transform: scale(1.1);
+    transition: all 0.2s ease;
+}

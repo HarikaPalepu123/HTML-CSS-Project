@@ -1,0 +1,11 @@
+h2{
+    color: aqua;
+    background-color: blueviolet;
+    border-radius: 10%;
+    box-shadow: 0 3px 4px 3px green;
+    border: 4px dotted red;
+   
+}
+h2:hover{
+    transform: translate(-10px);
+}
